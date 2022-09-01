@@ -15,3 +15,8 @@ a poll web application that user can choose a poll question and choose their res
 1. Application passes all unit tests.
 1. All navigation links work correctly.
 1. Application has some CSS styling and text is easy to read.
+
+## Retrospective Summary
+>Review your work and what you learned about applying a process and/or technology.
+
+>Summarize what you learned here. This is a reminder to yourself and an aid to other students.
