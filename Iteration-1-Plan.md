@@ -9,6 +9,7 @@ a poll web application that user can choose a poll question and choose their res
 1. user can vote choice in poll
 1. Show total vote of each choice in poll
 1. added publication date in each poll
+1. User can change voting during start and end period
 
 
 Milestone, at least one
