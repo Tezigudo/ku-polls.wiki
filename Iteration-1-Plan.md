@@ -1,11 +1,15 @@
 ## Goal
-a poll web application that user can choose a poll question and choose their response at those polls, after user submit their choice a response is recorded
+a poll web application that user can choose a poll question and choose their response at those polls, after user submit their choice a response is recorded.
 
 
 ## Feature
+1. feature1
+1. feature2
+1. feature3
 
 
-Features to implement
 Milestone, at least one
-Acceptance Criteria - how to evaluate the result?
+
+## Acceptance Criteria 
+<!-- how to evaluate the result? --!>
 
