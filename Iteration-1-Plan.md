@@ -5,9 +5,10 @@ a poll web application that user can choose a poll question and choose their res
 
 
 ## Feature
-1. feature1
-1. feature2
-1. feature3
+1. Display a list of poll question
+1. user can vote choice in poll
+1. Show total vote of each choice in poll
+1. added publication date in each poll
 
 
 Milestone, at least one
