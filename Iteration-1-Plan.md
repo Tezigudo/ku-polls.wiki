@@ -3,7 +3,7 @@ a poll web application that user can choose a poll question and choose their res
 
 ## Feature
 1. Display a list of poll question
-1. user can vote choice in poll
+1. A visitor may select a poll and vote for their preferred option. His vote counts toward the total.
 1. Show total vote of each choice in poll
 1. added publication date in each poll
 1. User can change voting during start and end period
