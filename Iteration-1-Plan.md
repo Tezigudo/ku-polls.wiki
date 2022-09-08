@@ -18,5 +18,7 @@ a poll web application that user can choose a poll question and choose their res
 
 ## Retrospective Summary
 >Review your work and what you learned about applying a process and/or technology.
+My web application can votes but it can vote randomly(doesnt need to login then vote), ,has published time bad UI and pathing(you need to go to localhost/port/polls to go to app.
+
 
 >Summarize what you learned here. This is a reminder to yourself and an aid to other students.
