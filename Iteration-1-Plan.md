@@ -17,8 +17,7 @@ a poll web application that user can choose a poll question and choose their res
 1. Application has some CSS styling and text is easy to read.
 
 ## Retrospective Summary
->Review your work and what you learned about applying a process and/or technology.
-My web application can votes but it can vote randomly(doesnt need to login then vote), ,has published time bad UI and pathing(you need to go to localhost/port/polls to go to app.
 
+My web application can votes but it can vote randomly(doesnt need to login then vote), ,has published time bad UI and pathing(you need to go to localhost/port/polls to go to app.I have learn about iterative software process. do a schedule backlog and all the things.
 
->Summarize what you learned here. This is a reminder to yourself and an aid to other students.
+I have learned what Django does, structure of it and lots of django things. eg. structure of https, how to pathing snd other
