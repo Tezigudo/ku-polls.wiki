@@ -1,12 +1,12 @@
 ## Goal
-add end date for polls, Improve webpage navigation, layout, and impove security by externalize configuration
+add end date for polls, Improve webpage navigation, layout, and impove security by externalize configuration.
 
 ## Feature
-1. Display a list of poll question
-1. A visitor may select a poll and vote for their preferred option. His vote counts toward the total.
-1. Show total vote of each choice in poll
-1. added publication date in each poll
-1. User can change voting during start and end period
+1. visitor can view result without voting.
+1. added end date for polls
+1. improve navigation pages
+1. impove some UI
+1. visitor cant vote question than ended / unpublished
 
 ## Acceptance Criteria 
 1. Application runs, displays list of current poll questions.
