@@ -17,6 +17,6 @@ add end date for polls, Improve webpage navigation, layout, and impove security 
 1. UI are readable and easily to use
 
 ## Retrospective Summary
->Review your work and what you learned about applying a process and/or technology.
+I have learnt more incremental software process and more lots of Django and html.
 
->Summarize what you learned here. This is a reminder to yourself and an aid to other students.
+I have learnt Django-html language (template language for Django) and how to redirecting in http. pathing and know Django deeper and deeper.and lastone `github flows` I know it deeper when I do it practically. Srry for my bad eng skill:(
