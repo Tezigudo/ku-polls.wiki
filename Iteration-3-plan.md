@@ -13,3 +13,4 @@ visitor must authenticate (log in) to vote.
 1. All unittest passed
 
 ## Retrospective Summary
+I got a perfect polls for me xD
